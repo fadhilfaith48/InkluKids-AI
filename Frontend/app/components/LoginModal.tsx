@@ -167,25 +167,27 @@ export function LoginModal({ isOpen, onClose }: LoginModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-black/40 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-[60] flex items-start justify-center bg-black/40 p-4 backdrop-blur-sm sm:items-center"
       role="dialog"
       aria-modal="true"
       aria-labelledby="login-modal-title"
     >
       <div
         ref={dialogRef}
-        className="modal-card relative w-full max-w-md max-h-[90vh] overflow-y-auto p-6 md:p-8"
+        className="modal-card relative w-full max-w-md max-h-[90dvh] overflow-y-auto p-6 md:p-8"
       >
-        <button
-          className="absolute right-4 top-4 grid h-10 w-10 place-items-center rounded-full border-2 border-ink bg-white text-ink focus-ring"
-          onClick={onClose}
-          aria-label="Tutup jendela masuk"
-          type="button"
-        >
-          <X className="h-5 w-5" />
-        </button>
+        <div className="modal-close-bar">
+          <button
+            className="grid h-11 w-11 min-h-11 min-w-11 place-items-center rounded-full border-2 border-ink bg-white text-ink focus-ring"
+            onClick={onClose}
+            aria-label="Tutup jendela masuk"
+            type="button"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        </div>
 
-        <div className="flex items-center gap-3 pr-10">
+        <div className="flex items-center gap-3 pr-12">
           <span className="grid h-12 w-12 place-items-center rounded-2xl border-2 border-ink bg-mint text-forest">
             {mode === 'signup' ? (
               <UserPlus className="h-6 w-6 stroke-[2.5]" />
@@ -302,7 +304,7 @@ export function LoginModal({ isOpen, onClose }: LoginModalProps) {
               <button
                 type="button"
                 onClick={() => setShowPassword((prev) => !prev)}
-                className="absolute right-2 top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-xl text-slateText hover:bg-[#FAF6F0] focus-ring"
+                className="absolute right-1.5 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-xl text-slateText hover:bg-[#FAF6F0] focus-ring"
                 aria-label={showPassword ? 'Sembunyikan password' : 'Tampilkan password'}
                 aria-pressed={showPassword}
                 disabled={!isConfigured || submitting}

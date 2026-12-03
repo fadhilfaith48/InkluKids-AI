@@ -23,21 +23,23 @@ export function HelpModal({ isOpen, onClose }: HelpModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-start justify-center bg-black/40 p-4 backdrop-blur-sm sm:items-center"
       role="dialog"
       aria-modal="true"
       aria-labelledby="help-modal-title"
     >
-      <div className="modal-card relative w-full max-w-xl max-h-[90vh] overflow-y-auto p-6 md:p-8">
-        <button
-          className="absolute right-4 top-4 grid h-10 w-10 place-items-center rounded-full border-2 border-ink bg-white text-ink focus-ring"
-          onClick={onClose}
-          aria-label="Tutup jendela bantuan"
-        >
-          <X className="h-5 w-5" />
-        </button>
+      <div className="modal-card relative w-full max-w-xl max-h-[90dvh] overflow-y-auto p-6 md:p-8">
+        <div className="modal-close-bar">
+          <button
+            className="grid h-11 w-11 min-h-11 min-w-11 place-items-center rounded-full border-2 border-ink bg-white text-ink focus-ring"
+            onClick={onClose}
+            aria-label="Tutup jendela bantuan"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 pr-12">
           <span className="grid h-12 w-12 place-items-center rounded-2xl border-2 border-ink bg-mint text-forest">
             <HelpCircle className="h-7 w-7 stroke-[2.5]" />
           </span>

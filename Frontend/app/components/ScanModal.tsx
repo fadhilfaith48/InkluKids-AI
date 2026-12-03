@@ -122,12 +122,12 @@ export function ScanModal({ isOpen, onClose, onScanSuccess }: ScanModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-3 sm:p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-start justify-center bg-black/40 p-3 backdrop-blur-sm sm:items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="scan-modal-title"
     >
-      <div className="modal-card relative w-full max-w-xl max-h-[90vh] overflow-y-auto overflow-x-hidden p-4 sm:p-6 md:p-8">
+      <div className="modal-card relative w-full max-w-xl max-h-[90dvh] overflow-y-auto overflow-x-hidden p-4 sm:p-6 md:p-8">
         {/* Modal Header (Sticky agar tombol tutup selalu terlihat saat digulir) */}
         <div className="sticky top-0 z-10 -mx-4 -mt-4 mb-2 flex items-start justify-between gap-3 border-b-2 border-ink/10 bg-white/95 px-4 py-3 backdrop-blur-sm sm:-mx-6 sm:-mt-6 sm:px-6 sm:py-4 md:-mx-8 md:-mt-8 md:px-8">
           <div className="flex min-w-0 items-center gap-3">

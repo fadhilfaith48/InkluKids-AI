@@ -229,11 +229,11 @@ export function QuizModal({
       role="dialog"
       aria-modal="true"
       aria-labelledby="quiz-modal-title"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-3 sm:p-4 backdrop-blur-sm animate-fadeIn"
+      className="fixed inset-0 z-50 flex items-start justify-center bg-black/60 p-3 backdrop-blur-sm animate-fadeIn sm:items-center sm:p-4"
     >
       <div
         ref={dialogRef}
-        className="relative w-full max-w-xl rounded-3xl border-3 border-ink bg-[#FFFDF9] p-4 sm:p-6 shadow-[8px_8px_0_#17304F] max-h-[90vh] overflow-y-auto overflow-x-hidden"
+        className="relative w-full max-w-xl rounded-3xl border-3 border-ink bg-[#FFFDF9] p-4 sm:p-6 shadow-[8px_8px_0_#17304F] max-h-[90dvh] overflow-y-auto overflow-x-hidden"
       >
         {/* Tombol Tutup (Sticky agar tetap terlihat saat digulir vertikal) */}
         <div className="sticky top-0 z-10 flex justify-end -mt-1 -mr-1 pointer-events-none">

@@ -18,6 +18,9 @@ const config: Config = {
         accent: "#F2A33A",
         slateText: "#49647B",
       },
+      borderWidth: {
+        3: "3px",
+      },
       fontFamily: {
         sans: ["Lexend", "system-ui", "sans-serif"],
         dyslexic: ["OpenDyslexic", "Lexend", "system-ui", "sans-serif"],

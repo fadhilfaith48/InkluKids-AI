@@ -153,22 +153,24 @@ export function CreateMaterialModal({
 
   return (
     <div
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-black/40 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-[60] flex items-start justify-center bg-black/40 p-4 backdrop-blur-sm sm:items-center"
       role="dialog"
       aria-modal="true"
       aria-labelledby="create-material-title"
     >
-      <div className="modal-card relative w-full max-w-2xl max-h-[92vh] overflow-y-auto p-6 md:p-8">
-        <button
-          className="absolute right-4 top-4 grid h-10 w-10 place-items-center rounded-full border-2 border-ink bg-white text-ink focus-ring"
-          onClick={onClose}
-          aria-label="Tutup jendela buat materi"
-          type="button"
-        >
-          <X className="h-5 w-5" />
-        </button>
+      <div className="modal-card relative w-full max-w-2xl max-h-[92dvh] overflow-y-auto p-6 md:p-8">
+        <div className="modal-close-bar">
+          <button
+            className="grid h-11 w-11 min-h-11 min-w-11 place-items-center rounded-full border-2 border-ink bg-white text-ink focus-ring"
+            onClick={onClose}
+            aria-label="Tutup jendela buat materi"
+            type="button"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        </div>
 
-        <div className="flex items-center gap-3 pr-10">
+        <div className="flex items-center gap-3 pr-12">
           <span className="grid h-12 w-12 place-items-center rounded-2xl border-2 border-ink bg-mint text-forest">
             <PencilLine className="h-6 w-6 stroke-[2.5]" />
           </span>
@@ -194,7 +196,7 @@ export function CreateMaterialModal({
               onChange={(e) => setTitle(e.target.value)}
               placeholder="Contoh: Siklus Air dan Hujan"
               maxLength={120}
-              className="w-full rounded-2xl border-2 border-ink bg-white px-3 py-2.5 text-sm font-bold text-ink placeholder:text-slateText focus-ring"
+              className="min-h-12 w-full rounded-2xl border-2 border-ink bg-white px-3 py-2.5 text-sm font-bold text-ink placeholder:text-slateText focus-ring"
             />
           </div>
 
@@ -272,7 +274,7 @@ export function CreateMaterialModal({
                       <span className="mt-1 grid h-6 w-6 flex-shrink-0 place-items-center rounded-full bg-ink text-[11px] font-black text-white">
                         {index + 1}
                       </span>
-                      <div className="flex-1 space-y-2">
+                      <div className="min-w-0 flex-1 space-y-2">
                         <textarea
                           value={point.text}
                           onChange={(e) => handlePointChange(index, 'text', e.target.value)}
@@ -285,13 +287,13 @@ export function CreateMaterialModal({
                           value={point.analogy || ''}
                           onChange={(e) => handlePointChange(index, 'analogy', e.target.value)}
                           placeholder="Analogi sederhana (opsional)"
-                          className="w-full rounded-xl border border-slateText/40 bg-white px-2.5 py-1.5 text-xs text-ink focus-ring"
+                          className="min-h-11 w-full rounded-xl border border-slateText/40 bg-white px-2.5 py-1.5 text-xs text-ink focus-ring"
                         />
                       </div>
                       <button
                         type="button"
                         onClick={() => handleRemovePoint(index)}
-                        className="mt-1 grid h-8 w-8 flex-shrink-0 place-items-center rounded-xl border-2 border-[#B23A48] bg-white text-[#B23A48] focus-ring"
+                        className="mt-1 grid h-11 w-11 min-h-11 min-w-11 flex-shrink-0 place-items-center rounded-xl border-2 border-[#B23A48] bg-white text-[#B23A48] focus-ring"
                         aria-label={`Hapus poin ${index + 1}`}
                       >
                         <Trash2 className="h-4 w-4" />

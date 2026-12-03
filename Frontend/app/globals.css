@@ -19,6 +19,7 @@
   body {
     min-width: 320px;
     min-height: 100vh;
+    min-height: 100dvh;
     overflow-x: hidden;
   }
 
@@ -62,6 +63,7 @@
 /* App Background & Shell */
 .app-shell {
   min-height: 100vh;
+  min-height: 100dvh;
   background:
     radial-gradient(circle at 88% 10%, rgb(39 122 91 / 9%) 0 5rem, transparent 5.1rem),
     radial-gradient(circle at 8% 82%, rgb(220 232 253 / 35%) 0 10rem, transparent 10.1rem),
@@ -195,6 +197,7 @@ select:focus-visible {
   display: grid;
   height: 5rem;
   width: 5rem;
+  flex-shrink: 0;
   place-items: center;
   border: 3px solid #17304f;
   border-radius: 22px;
@@ -217,6 +220,32 @@ select:focus-visible {
 
 .setting-card {
   padding: clamp(1.25rem, 4vw, 2rem);
+}
+
+/* Tombol tutup modal tetap terlihat saat isi modal digulir. */
+.modal-close-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-end;
+  margin: -1.5rem -1.5rem 0.5rem 0;
+  padding: 1.5rem 1.5rem 0.25rem;
+  background: #fff;
+}
+
+@media (max-width: 639px) {
+  .modal-close-bar {
+    margin: -1rem -1rem 0.5rem 0;
+    padding: 1rem 1rem 0.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .modal-close-bar {
+    margin: -2rem -2rem 0.5rem 0;
+    padding: 2rem 2rem 0.25rem;
+  }
 }
 
 /* Primary and Action Buttons */
@@ -311,6 +340,21 @@ select:focus-visible {
   font-weight: 700;
   line-height: 1.4;
   box-shadow: 3px 3px 0 #17304f;
+}
+
+/* Di layar HP, perkecil maskot agar tidak menutupi konten. */
+@media (max-width: 420px) {
+  .mascot {
+    width: 5.75rem;
+    height: 6.15rem;
+  }
+
+  .mascot-bubble {
+    max-width: 10.5rem;
+    margin-bottom: 2.9rem;
+    padding: 0.6rem 0.8rem;
+    font-size: 0.78rem;
+  }
 }
 
 /* Progress bar */
