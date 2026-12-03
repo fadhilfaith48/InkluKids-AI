@@ -80,17 +80,8 @@
   line-height: 1.8;
 }
 
-.font-normal {
-  font-size: 100%;
-}
-
-.font-large {
-  font-size: 115%;
-}
-
-.font-extra {
-  font-size: 130%;
-}
+/* Ukuran Besar/Sangat Besar diatur lewat font-size elemen <html>
+   (lihat page.tsx) agar semua ukuran berbasis rem ikut menyesuaikan. */
 
 .spacing-wide {
   line-height: 2 !important;

@@ -126,6 +126,18 @@ export default function App() {
     }
   }, [profile]);
 
+  // Terapkan skala ukuran teks ke elemen root agar satuan rem (termasuk
+  // kelas text-* Tailwind) ikut membesar, bukan hanya teks tanpa ukuran.
+  useEffect(() => {
+    const root = document.documentElement;
+    const scale =
+      settings.fontSize === 'large' ? '115%' : settings.fontSize === 'extra' ? '130%' : '100%';
+    root.style.fontSize = scale;
+    return () => {
+      root.style.fontSize = '';
+    };
+  }, [settings.fontSize]);
+
   // Mascot dynamic messages
   const [mascotMessage, setMascotMessage] = useState(
     'Halo teman! Mau belajar apa hari ini?'
@@ -468,7 +480,7 @@ export default function App() {
 
   return (
     <div
-      className={`app-shell font-${settings.fontSize} ${
+      className={`app-shell ${
         settings.fontPreference === 'dyslexic' ? 'font-dyslexic' : 'font-sans'
       } ${settings.lineSpacing === 'wide' ? 'spacing-wide' : ''} ${
         settings.calmMode ? 'calm-mode' : ''
