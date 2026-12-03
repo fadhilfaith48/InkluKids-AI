@@ -267,9 +267,9 @@ export function ReadModeView({
       {/* Glosarium Istilah Sulit (Jika ada) */}
       {lesson.glossary && lesson.glossary.length > 0 && (
         <div className="mt-8 rounded-2xl border-2 border-ink bg-[#FAF6F0] p-4">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slateText">
-              <BookA className="h-4 w-4 text-forest" />
+              <BookA className="h-4 w-4 flex-shrink-0 text-forest" />
               Kamus Kata Penting di Halaman Ini:
             </div>
             <span className="text-[11px] font-medium text-slateText">
@@ -296,9 +296,9 @@ export function ReadModeView({
       )}
 
       {/* Navigasi Kartu: Sebelumnya dan Lanjut */}
-      <div className="mt-8 flex items-center justify-between gap-4 border-t-2 border-dashed border-gray-200 pt-6">
+      <div className="mt-8 flex flex-col gap-3 border-t-2 border-dashed border-gray-200 pt-6 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
         <button
-          className="secondary-button px-5"
+          className="secondary-button w-full px-5 sm:w-auto"
           onClick={handlePrev}
           disabled={currentIdx === 0}
           aria-label="Kartu sebelumnya"
@@ -307,7 +307,7 @@ export function ReadModeView({
         </button>
 
         <button
-          className="primary-button px-8 flex items-center gap-2"
+          className="primary-button w-full px-8 sm:w-auto flex items-center justify-center gap-2"
           onClick={handleNext}
           aria-label={isLast ? 'Selesaikan materi' : 'Lanjut ke kartu berikutnya'}
         >

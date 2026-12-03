@@ -581,7 +581,7 @@ export default function App() {
                 </span>
               </div>
 
-              <div className="grid gap-5 sm:grid-cols-1 md:grid-cols-3">
+              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {(Object.keys(modeDetails) as LearningMode[]).map((modeKey) => {
                   const item = modeDetails[modeKey];
                   return (
@@ -694,7 +694,7 @@ export default function App() {
                         {mKey === 'read' && <BookOpen className="h-4 w-4 flex-shrink-0" />}
                         {mKey === 'visual' && <Eye className="h-4 w-4 flex-shrink-0" />}
                         {mKey === 'sound' && <Volume2 className="h-4 w-4 flex-shrink-0" />}
-                        <span className="truncate">{modeDetails[mKey].label}</span>
+                        <span className="min-w-0 truncate">{modeDetails[mKey].label}</span>
                       </button>
                     ))}
                   </div>

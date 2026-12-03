@@ -148,7 +148,7 @@ export function HistoryView({
   });
 
   return (
-    <div className="mx-auto w-full max-w-4xl px-4 py-6 md:py-10">
+    <div className="mx-auto w-full max-w-4xl px-4 pb-40 pt-6 md:pb-44 md:pt-10">
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
@@ -237,13 +237,13 @@ export function HistoryView({
               key={item.id}
               className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-3xl border-3 border-ink bg-white p-5 md:p-6 shadow-[3px_3px_0_#17304F] transition-all hover:bg-[#FFFDF9]"
             >
-              <div className="flex items-start gap-4 flex-1">
+              <div className="flex min-w-0 flex-1 items-start gap-4">
                 <span className="grid h-12 w-12 flex-shrink-0 place-items-center rounded-2xl border-2 border-ink bg-mint text-forest shadow-[2px_2px_0_#17304F]">
                   <BookOpen className="h-6 w-6 stroke-[2.5]" />
                 </span>
-                <div>
+                <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <h3 className="text-xl font-extrabold text-ink leading-tight">
+                    <h3 className="break-words text-xl font-extrabold text-ink leading-tight">
                       {item.title}
                     </h3>
 
@@ -312,7 +312,7 @@ export function HistoryView({
                 </button>
 
                 <button
-                  className="grid h-12 w-12 place-items-center rounded-2xl border-2 border-ink bg-white text-slateText hover:text-red-600 hover:bg-red-50 focus-ring shadow-[2px_2px_0_#17304F]"
+                  className="grid h-12 w-12 min-w-12 flex-shrink-0 place-items-center rounded-2xl border-2 border-ink bg-white text-slateText hover:text-red-600 hover:bg-red-50 focus-ring shadow-[2px_2px_0_#17304F]"
                   onClick={() => onDeleteLesson(item.id)}
                   aria-label={`Hapus materi ${item.title}`}
                   title="Hapus dari riwayat"

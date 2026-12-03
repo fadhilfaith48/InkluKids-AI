@@ -313,9 +313,9 @@ export function VisualModeView({
       )}
 
       {/* Navigasi Card */}
-      <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t-2 border-dashed border-gray-200 pt-6 sm:flex-nowrap sm:gap-4">
+      <div className="mt-8 flex flex-col gap-3 border-t-2 border-dashed border-gray-200 pt-6 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
         <button
-          className="secondary-button flex-1 px-4 sm:flex-initial sm:px-5"
+          className="secondary-button w-full px-4 sm:w-auto sm:px-5"
           onClick={handlePrev}
           disabled={activeCardIdx === 0}
           aria-label="Kartu visual sebelumnya"
@@ -324,7 +324,7 @@ export function VisualModeView({
         </button>
 
         <button
-          className="primary-button flex-1 px-5 sm:flex-initial sm:px-8 flex items-center gap-2"
+          className="primary-button w-full px-5 sm:w-auto sm:px-8 flex items-center justify-center gap-2"
           onClick={handleNext}
           aria-label={isLast ? 'Selesaikan visual flashcard' : 'Lanjut ke kartu visual berikutnya'}
         >

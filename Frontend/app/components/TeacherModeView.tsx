@@ -235,7 +235,7 @@ export function TeacherModeView({
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder={lesson.title}
                 maxLength={120}
-                className="w-full rounded-xl border-2 border-ink bg-white p-2.5 text-sm font-bold text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
+                className="min-h-12 w-full rounded-xl border-2 border-ink bg-white p-2.5 text-sm font-bold text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
               />
               <p className="mt-1 text-[11px] text-slateText">
                 Judul ini tampil di daftar Materi Saya siswa. Kosongkan untuk memakai judul asli.
@@ -267,7 +267,7 @@ export function TeacherModeView({
                       rows={2}
                       value={pt.text}
                       onChange={(e) => handlePointChange(idx, e.target.value)}
-                      className="w-full rounded-xl border-2 border-ink bg-white p-2.5 text-sm font-semibold text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
+                      className="min-h-12 w-full rounded-xl border-2 border-ink bg-white p-2.5 text-sm font-semibold text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
                     />
                   </div>
 
@@ -282,7 +282,7 @@ export function TeacherModeView({
                       value={pt.analogy || ''}
                       placeholder="Contoh perumpamaan konkret..."
                       onChange={(e) => handleAnalogyChange(idx, e.target.value)}
-                      className="w-full rounded-xl border-2 border-ink bg-white p-2 text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
+                      className="min-h-12 w-full rounded-xl border-2 border-ink bg-white p-2 text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
                     />
                   </div>
                 </div>
@@ -300,7 +300,7 @@ export function TeacherModeView({
                   value={teacherName}
                   onChange={(e) => setTeacherName(e.target.value)}
                   placeholder="Contoh: Ibu Rina, S.Pd (Guru Pendamping)"
-                  className="w-full rounded-xl border-2 border-ink bg-white p-2 text-xs font-bold text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
+                  className="min-h-12 w-full rounded-xl border-2 border-ink bg-white p-2 text-xs font-bold text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
                 />
               </div>
 
@@ -313,7 +313,7 @@ export function TeacherModeView({
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder="Contoh: Pelajari poin 1 dan 2 terlebih dahulu."
-                  className="w-full rounded-xl border-2 border-ink bg-white p-2 text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
+                  className="min-h-12 w-full rounded-xl border-2 border-ink bg-white p-2 text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-[#F2A33A]"
                 />
               </div>
             </div>

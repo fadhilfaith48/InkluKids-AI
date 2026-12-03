@@ -29,7 +29,7 @@ export function SettingsView({
   ];
 
   return (
-    <div className="mx-auto w-full max-w-4xl px-4 py-6 md:py-10">
+    <div className="mx-auto w-full max-w-4xl px-4 pb-40 pt-6 md:pb-44 md:pt-10">
       {/* Header */}
       <div>
         <span className="text-xs font-bold uppercase tracking-wider text-forest">
@@ -212,7 +212,7 @@ export function SettingsView({
         </section>
 
         {/* 4. Mode Tenang (Calm Mode) */}
-        <section className="setting-card flex items-center justify-between gap-4">
+        <section className="setting-card flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <div className="flex items-start gap-3">
             <span className="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-peach text-ink border border-ink">
               <Moon className="h-5 w-5 stroke-[2.5]" />
@@ -241,7 +241,7 @@ export function SettingsView({
         </section>
 
         {/* 4. Kontras Tinggi */}
-        <section className="setting-card flex items-center justify-between gap-4">
+        <section className="setting-card flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <div className="flex items-start gap-3">
             <span className="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-gray-200 text-ink border border-ink">
               <Contrast className="h-5 w-5 stroke-[2.5]" />
@@ -270,7 +270,7 @@ export function SettingsView({
         </section>
 
         {/* 5. Pembacaan Suara Otomatis */}
-        <section className="setting-card flex items-center justify-between gap-4">
+        <section className="setting-card flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <div className="flex items-start gap-3">
             <span className="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-mint text-forest border border-ink">
               <Volume2 className="h-5 w-5 stroke-[2.5]" />

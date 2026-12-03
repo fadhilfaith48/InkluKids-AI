@@ -51,7 +51,7 @@ export function Header({
     .join('');
 
   return (
-    <header className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-2 px-3 py-3 sm:flex-nowrap sm:gap-3 sm:px-6 md:py-6">
+    <header className="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-2 px-3 py-3 sm:flex-nowrap sm:gap-3 sm:px-6 md:py-6">
       {/* Brand logo & tagline */}
       <button
         className="flex min-h-12 items-center gap-2.5 rounded-2xl px-2 text-left focus-ring sm:gap-3"
@@ -69,7 +69,7 @@ export function Header({
             <BookOpen className="h-6 w-6 stroke-[2.5]" />
           )}
         </span>
-        <span className="hidden sm:block">
+        <span className="hidden md:block">
           <span className="flex items-center gap-1.5">
             <strong className="block text-[18px] leading-tight text-ink font-bold">
               PahamInklusif AI
@@ -87,13 +87,13 @@ export function Header({
       </button>
 
       {/* Navigasi Utama & Role Toggle */}
-      <nav className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2.5" aria-label="Navigasi utama">
+      <nav className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2.5 xl:gap-1" aria-label="Navigasi utama">
         {/* Toggle Mode Siswa / Mode Guru */}
         {canToggleRole && (
           <button
             type="button"
             onClick={onToggleRole}
-            className={`flex min-h-12 items-center gap-1.5 rounded-2xl border-2 border-ink px-2.5 py-2 text-xs font-black shadow-[2px_2px_0_#17304F] transition-all focus-ring sm:px-3 ${
+            className={`flex min-h-12 min-w-12 items-center justify-center gap-1.5 rounded-2xl border-2 border-ink px-2.5 py-2 text-xs font-black shadow-[2px_2px_0_#17304F] transition-all focus-ring sm:px-3 ${
               isGuru
                 ? 'bg-[#DCE8FD] text-[#1F5F85] hover:bg-[#c8ddfb]'
                 : 'bg-white text-ink hover:bg-[#FAF6F0]'
@@ -104,12 +104,12 @@ export function Header({
             {isGuru ? (
               <>
                 <UserCheck className="h-4 w-4" />
-                <span className="hidden sm:inline">Mode Guru</span>
+                <span className="hidden lg:inline">Mode Guru</span>
               </>
             ) : (
               <>
                 <GraduationCap className="h-4 w-4 text-forest" />
-                <span className="hidden sm:inline">Mode Guru?</span>
+                <span className="hidden lg:inline">Mode Guru?</span>
               </>
             )}
           </button>
@@ -128,7 +128,7 @@ export function Header({
               {displayName}
             </span>
             <span
-              className={`hidden rounded-md px-1.5 py-0.5 text-[10px] font-black xs:inline sm:inline ${
+              className={`hidden rounded-md px-1.5 py-0.5 text-[10px] font-black sm:inline ${
                 authUser.role === 'guru'
                   ? 'bg-[#DCE8FD] text-[#1F5F85]'
                   : 'bg-mint text-forest'
@@ -139,7 +139,7 @@ export function Header({
             <button
               type="button"
               onClick={onSignOut}
-              className="grid min-h-10 min-w-10 place-items-center rounded-xl text-slateText hover:bg-[#FAF6F0] hover:text-ink focus-ring"
+              className="grid min-h-11 min-w-11 place-items-center rounded-xl text-slateText hover:bg-[#FAF6F0] hover:text-ink focus-ring"
               aria-label={`Keluar dari akun ${displayName}`}
               title="Keluar"
             >
@@ -150,64 +150,64 @@ export function Header({
           <button
             type="button"
             onClick={onOpenLogin}
-            className="flex min-h-12 items-center gap-1.5 rounded-2xl border-2 border-ink bg-[#FAF6F0] px-2.5 py-2 text-xs font-black text-ink shadow-[2px_2px_0_#17304F] transition-all hover:bg-white focus-ring sm:px-3"
+            className="flex min-h-12 min-w-12 items-center justify-center gap-1.5 rounded-2xl border-2 border-ink bg-[#FAF6F0] px-2.5 py-2 text-xs font-black text-ink shadow-[2px_2px_0_#17304F] transition-all hover:bg-white focus-ring sm:px-3"
             aria-label="Masuk ke akun guru atau siswa"
             title="Masuk"
           >
             <LogIn className="h-4 w-4 text-forest" />
-            <span className="hidden sm:inline">Masuk</span>
+            <span className="hidden lg:inline">Masuk</span>
           </button>
         )}
 
         <button
-          className={`nav-button px-2.5 sm:px-4 ${activeTab === 'home' ? 'nav-button-active' : ''}`}
+          className={`nav-button px-2.5 sm:px-4 xl:px-3 ${activeTab === 'home' ? 'nav-button-active' : ''}`}
           onClick={() => setActiveTab('home')}
           aria-current={activeTab === 'home' ? 'page' : undefined}
           title="Beranda"
         >
           <Home className="h-5 w-5" />
-          <span className="hidden md:inline">Beranda</span>
+          <span className="hidden xl:inline">Beranda</span>
         </button>
 
         <button
-          className="nav-button bg-mint px-2.5 text-ink hover:bg-[#c9ebd9] sm:px-4"
+          className="nav-button bg-mint px-2.5 text-ink hover:bg-[#c9ebd9] sm:px-4 xl:px-3"
           onClick={onOpenScan}
           aria-label="Pindai Buku Pelajaran"
           title="Pindai Halaman Buku"
         >
           <Camera className="h-5 w-5 text-forest" />
-          <span className="hidden md:inline">Pindai Buku</span>
+          <span className="hidden xl:inline">Pindai Buku</span>
         </button>
 
         <button
-          className={`nav-button px-2.5 sm:px-4 ${activeTab === 'history' ? 'nav-button-active' : ''}`}
+          className={`nav-button px-2.5 sm:px-4 xl:px-3 ${activeTab === 'history' ? 'nav-button-active' : ''}`}
           onClick={() => setActiveTab('history')}
           aria-current={activeTab === 'history' ? 'page' : undefined}
           title="Materi Saya (Riwayat)"
         >
           <Bookmark className="h-5 w-5" />
-          <span className="hidden md:inline">Materi Saya</span>
+          <span className="hidden xl:inline">Materi Saya</span>
         </button>
 
         <button
-          className={`nav-button px-2.5 sm:px-4 ${activeTab === 'settings' ? 'nav-button-active' : ''}`}
+          className={`nav-button px-2.5 sm:px-4 xl:px-3 ${activeTab === 'settings' ? 'nav-button-active' : ''}`}
           onClick={() => setActiveTab('settings')}
           aria-current={activeTab === 'settings' ? 'page' : undefined}
           title="Pengaturan Aksesibilitas"
         >
           <Settings className="h-5 w-5" />
-          <span className="hidden md:inline">Pengaturan</span>
+          <span className="hidden xl:inline">Pengaturan</span>
         </button>
 
         <button
-          className="nav-button bg-white px-2.5 text-ink sm:px-4"
+          className="nav-button bg-white px-2.5 text-ink sm:px-4 xl:px-3"
           type="button"
           aria-label="Bantuan penggunaan aplikasi"
           title="Bantuan"
           onClick={onOpenHelp}
         >
           <HelpCircle className="h-5 w-5 text-ink" />
-          <span className="hidden lg:inline">Bantuan</span>
+          <span className="hidden xl:inline">Bantuan</span>
         </button>
       </nav>
     </header>
